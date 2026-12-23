@@ -1,4 +1,4 @@
-## Olá, sou o Marcelo Bevilacqua de Andrade 💻
+## Olá, sou o Marcelo  💻
 
 ## Sobre...
 
